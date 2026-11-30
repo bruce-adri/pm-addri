@@ -134,3 +134,8 @@ Mustafa (DAHLEH Realty) viene a Alicante del 30 nov al 4 dic, 3 personas (= viaj
 
 ## 26 nov 2026: DAHLEH
 - Email a Mustafa listo para el vie 27 a las 8:30 (`bruce/knowledge/mpc-group/reports-comerciales/2026-11-26-dahleh-agenda/email-agenda-mustafa.md`): agenda sugerida en el cuerpo, oferta de recogida y la lista de documentación eslovaca del 29 oct + el formulario. Pendiente: quién firma por MPC y quién prepara el contrato.
+
+## 30 nov 2026 — DAHLEH en Alicante
+- Cambio de plan: alquilan coche (sin recogida en el aeropuerto). Lun 30: Nature Views 13:00 → Aura ~15:30 → sede de Benejúzar ~18:00 (firma del acuerdo; pendiente confirmar que se firmó y quién firmó por MPC).
+- Tras la visita: **ven mucho potencial en Aura**. Mar 1 dic: Pórtico Plaza II.
+- Material: Investor Packs (EN) v4 de Aura y Pórtico II (ver inversores-packs.md).
