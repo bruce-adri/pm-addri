@@ -50,3 +50,6 @@ Campaña de prueba: **100 llamadas/mes**, solo español, alcance **Aura Condomin
 
 ## 3 nov 2026 — LinkedIn
 - "Del plano a la grúa" PUBLICADO a las 8:33 (Bruce, con el OK de Adrián), sin foto. Abre con la cita "¿Seguro que esto se hace?" (prueba de arrancar con pregunta). Medir a 24 h (mié 4) y a 7 días (mar 10).
+
+## 1 dic 2026
+- LinkedIn: "agencia de otro país: el mismo producto, otra cultura, otra venta" programado para el jue 3 dic a las 18:30 (auditado 🟡 → corregido). En espera: "la pregunta que hago en una entrevista".

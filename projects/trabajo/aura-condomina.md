@@ -373,3 +373,9 @@ Propuesta para Manuel: 75 % de la comisión (1,5 % nacional / 3 % internacional)
 
 ## 26 nov 2026 (tarde): horquilla de 2D
 - Informe de precios v5 (`Bruce/01 Dirección`): horquilla de 2D por tamaño (opción B de Adrián). Pequeños 243.900–251.900 €, grandes 259.900–269.900 €; −102.000 € en el bloque, 18 de 19 rebajadas; planta 1 a 38.000 €; A2D a 267.900 €. Dirección elige moderado u horquilla. Falta decidir si pasa a ser la recomendación principal.
+
+## 1 dic 2026 — Plan 20K con IVA como al 4 %
+- Acuerdo del comité del 30 nov: MPC bonifica la diferencia entre el IVA legal (10 %) y el 4 % sobre la entrada de 20.000 € (1.090,91 €/vivienda), 1D y 2D, sin límite de unidades, reservas hasta el vie 29/01/2027. Validado según Adrián.
+- Copy: "IVA como al 4 % en tu entrada. La diferencia la pagamos nosotros". Nunca "cobramos el 4 %" ni "esperar sale más caro por el IVA".
+- Equipo: Bruce/05 Equipo (argumentario + creatividades, 🟢). Anuncios: Bruce/07 Marketing. Interno con coste: 00 En curso (10.909 €/10 ventas).
+- Pendiente: fecha de lanzamiento, sello + letra pequeña en los 6 anuncios del 19 nov, contacto a los leads de Aura.
