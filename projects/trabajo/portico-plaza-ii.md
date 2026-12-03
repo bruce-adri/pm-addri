@@ -2,7 +2,7 @@
 area: trabajo
 status: 🟢 activo
 priority: crítica
-updated: 2026-10-29
+updated: 2026-12-03
 ---
 
 # Pórtico Plaza II (53 viv., Bulevar del Pla, Alicante)
@@ -114,3 +114,9 @@ Informe de 2 páginas para Manuel: `~/bruce/knowledge/mpc-group/reports-comercia
 - **20 nov 2026:** informe para el comité «Personalización: lo aprendido para Aura» (v2, con Virginia de Producción). Precio de las reformas = ETOSA + beneficio de MPC + 10 % de IVA → el cliente no recibirá el dossier de ETOSA, sino un catálogo propio. Proceso alargado 13 días. A decidir: contrato antes del pago (2-3 días de margen) y ampliaciones de plazo. En `~/Desktop/MPC Group/Comité dirección/`.
 
 - **23 nov 2026 (comité):** Fernando Alonso cerrado en **340.000 €** (original 322,5k; de 360k a 340k). Agencia 6.000 €; el asesor, sin la comisión habitual. Falta decidir quién lo mete en el CRM.
+
+## Libro de venta (3 dic 2026)
+- Borrador de Jonathan (68 págs.) revisado; Bruce montó la versión corregida: `~/Desktop/Bruce/00 En curso/2026-12-03 Pórtico II — Libro de venta (v1).pdf` (auditada 🟡 → corregida).
+- Cambios: aviso legal (decía "AURA Condomina" en 20 págs.), pág. 3 nueva, cronología única 1992-2026, pág. 7 "Por qué Pórtico Plaza II" (en vez del bloque de agencias), tildes, mapa sin negocios ajenos.
+- Decisiones de Adrián: Alicante sin cambios; 1992 = "Nace el grupo"; sin gimnasio ni "solárium totalmente equipado".
+- Pendiente Jonathan: mapa limpio, iconos pág. 7, logos unificados, "Solárium" y decimales en fichas, títulos. Confirmar: entregas 2025 y "todas vendidas", aval desde la reserva, E3-ÁTICOC disponible. Al cerrarlo → `07 Marketing`.
