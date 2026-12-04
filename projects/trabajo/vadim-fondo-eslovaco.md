@@ -120,3 +120,6 @@ Vadim propone que Adrián viaje a Eslovaquia para presentar MPC Group y sus prom
 - Nota interna de costes: 24-48 k€/año para MPC, es decir, 1.300-5.300 € por venta.
 - Abierto: retribución de Arbitas por venta, Kristina, techo de presupuesto mensual.
 - Vadim (email del 9 nov): pide la hipoteca directamente sobre Pórtico; solo es posible con la obra terminada. Préstamo de reforma: solo vías legítimas, sin facturas ficticias.
+
+## 4 dic 2026 — Respuesta a Arbitas (decisión de Adrián)
+Piloto 6 meses sin SL; gastos al 50 % (MPC ≤1.500 €/mes; 4.500 € a 3 meses, máx. 9.000 € vs 18.000 € pedidos); revisión a 3 meses con ≥3 reservas; exclusiva Eslovaquia + Rep. Checa, DAHLEH dentro de su red (MPC le paga directo); comisión total del canal > comisión de agencia, la diferencia al 50 % MPC/Arbitas (sustituye al ~2 % fijo). Viaje del cliente: reembolso si reserva en 30 días, con tope. Fuera del comité del 7 dic. Siguiente: fijar la comisión del canal con escenarios en euros. Detalle: `bruce/knowledge/mpc-group/arbitas-sicav-propuesta-spv-2026-11.md`.

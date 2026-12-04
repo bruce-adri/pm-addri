@@ -120,3 +120,6 @@ Informe de 2 páginas para Manuel: `~/bruce/knowledge/mpc-group/reports-comercia
 - Cambios: aviso legal (decía "AURA Condomina" en 20 págs.), pág. 3 nueva, cronología única 1992-2026, pág. 7 "Por qué Pórtico Plaza II" (en vez del bloque de agencias), tildes, mapa sin negocios ajenos.
 - Decisiones de Adrián: Alicante sin cambios; 1992 = "Nace el grupo"; sin gimnasio ni "solárium totalmente equipado".
 - Pendiente Jonathan: mapa limpio, iconos pág. 7, logos unificados, "Solárium" y decimales en fichas, títulos. Confirmar: entregas 2025 y "todas vendidas", aval desde la reserva, E3-ÁTICOC disponible. Al cerrarlo → `07 Marketing`.
+
+## 4 dic 2026
+Venta E3-4A (3D, 95 m²) a Tarek Hannachi y Wafa Dadouche vía Metainmo: 399.000 € + IVA. Opción del 23 nov (3.000 € el 27 nov + 12.000 € el 3 dic); CV en preparación.

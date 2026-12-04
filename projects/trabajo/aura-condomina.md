@@ -379,3 +379,10 @@ Propuesta para Manuel: 75 % de la comisión (1,5 % nacional / 3 % internacional)
 - Copy: "IVA como al 4 % en tu entrada. La diferencia la pagamos nosotros". Nunca "cobramos el 4 %" ni "esperar sale más caro por el IVA".
 - Equipo: Bruce/05 Equipo (argumentario + creatividades, 🟢). Anuncios: Bruce/07 Marketing. Interno con coste: 00 En curso (10.909 €/10 ventas).
 - Pendiente: fecha de lanzamiento, sello + letra pequeña en los 6 anuncios del 19 nov, contacto a los leads de Aura.
+
+## 4 dic 2026 — Acuerdo de precios y Aura Murcia
+- Reunión del 3 dic (Manuel + Adrián): bajada −450.000 € en el bloque 1 (2D −306.000 € / −6,1 %; 3D −144.000 € / −3,3 %; 1D y singulares sin cambios). Desde: 1D 193.900 · 2D 239.900 · 2D grande 243.900 · 3D 327.900 (+ IVA).
+- 15 publicadas, las mismas en Idealista y landing (2×1D, 9×2D, 4×3D; singulares A3C y A5B); rotación el mismo día. Documento: `bruce/knowledge/mpc-group/reports-comerciales/2026-12-04-aura-precios-acuerdo/`.
+- Nombre: AURA MURCIA. Alcance y responsables: `.../2026-12-04-aura-murcia-cambio-nombre/`. QR del stand → auracondomina.es (no apagar; 301).
+- Venta A3F (1D) a Víctor Pertusa, hermano de Manuel: 172.563 € + IVA (semana 22-28 nov).
+- Pendiente (comité 7 dic): ratificar, fecha de entrada en vigor, vecino de planta (tope), relanzamiento vs. silencioso.
