@@ -386,3 +386,7 @@ Propuesta para Manuel: 75 % de la comisión (1,5 % nacional / 3 % internacional)
 - Nombre: AURA MURCIA. Alcance y responsables: `.../2026-12-04-aura-murcia-cambio-nombre/`. QR del stand → auracondomina.es (no apagar; 301).
 - Venta A3F (1D) a Víctor Pertusa, hermano de Manuel: 172.563 € + IVA (semana 22-28 nov).
 - Pendiente (comité 7 dic): ratificar, fecha de entrada en vigor, vecino de planta (tope), relanzamiento vs. silencioso.
+
+
+## 7 dic 2026
+- Comité: Abanca se retira de la financiación de Aura; seguimos con CaixaBank, Bankinter e Ibercaja. Caseta (chimenea) y oficina (suelo nuevo, vinilo hasta el suelo) → Jonathan. Tour virtual del 2D incluido en la maqueta virtual. C.C. Nueva Condomina: ver con Roberto ubicación y coste. Precios del bloque 1: reunión a las 16:30, resultado pendiente.

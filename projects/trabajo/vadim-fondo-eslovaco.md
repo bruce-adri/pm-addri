@@ -123,3 +123,7 @@ Vadim propone que Adrián viaje a Eslovaquia para presentar MPC Group y sus prom
 
 ## 4 dic 2026 — Respuesta a Arbitas (decisión de Adrián)
 Piloto 6 meses sin SL; gastos al 50 % (MPC ≤1.500 €/mes; 4.500 € a 3 meses, máx. 9.000 € vs 18.000 € pedidos); revisión a 3 meses con ≥3 reservas; exclusiva Eslovaquia + Rep. Checa, DAHLEH dentro de su red (MPC le paga directo); comisión total del canal > comisión de agencia, la diferencia al 50 % MPC/Arbitas (sustituye al ~2 % fijo). Viaje del cliente: reembolso si reserva en 30 días, con tope. Fuera del comité del 7 dic. Siguiente: fijar la comisión del canal con escenarios en euros. Detalle: `bruce/knowledge/mpc-group/arbitas-sicav-propuesta-spv-2026-11.md`.
+
+
+## 7 dic 2026
+- Comité: Manuel, nada de crear sociedad con Arbitas por ahora; empezar colaborando. Encaja con el piloto sin SL de Adrián.

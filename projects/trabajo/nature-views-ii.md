@@ -35,3 +35,7 @@ Bruce investigó en metainmo (61 promociones de Torrevieja), resales-online e id
 Documento externo listo para Vadim (Arbitas SICAV): `~/bruce/knowledge/mpc-group/reports-comerciales/2026-08-14-nature-views-ii-presentacion-inversion-vadim.html/.pdf`. Precio de lista únicamente. Contexto de mercado (Torrevieja nº1 España en viviendas turísticas, oferta regulada cayendo 29-35%, solo 13% hoteles en Booking.com; tres fuentes de precio: Idealista/Tinsa/Bankinter), revalorización real de NV I, retorno combinado a 32 meses (23,2%-28,2% ático / 14,5%-18,5% planta baja), y horizonte a 5 años (compra + entrega + 3 años de explotación + venta individual/en bloque, retorno total ~65%/~43%). Menciona la parcela terciaria de MPC (centro comercial adyacente) como valor añadido. Solo en ES.
 
 **Documento interno separado — NO enviar a Vadim:** `~/bruce/knowledge/mpc-group/reports-comerciales/2026-08-14-nature-views-ii-escenarios-descuento-interno.html/.pdf` — compara precio de lista (20 viviendas, 6.996.000€) vs. descuento -5%/-10% vs. **Escenario C** (venta a 5,5M€ + fee de gestión de obra 500.000€/año pagado por el fondo a MPC; con el fee, cuesta menos a MPC que el -10% simple). **Pendiente: Adrián decide con Manuel qué escenario ofrecer antes de enviar nada a Vadim.**
+
+
+## 7 dic 2026
+- Comité: todo preparado este mes, lanzamiento en enero. Preparar protocolo de cómo y cuándo se lanza; comisión probablemente del 10 % (a confirmar). Cambiar la valla de NV II con todas las promociones.

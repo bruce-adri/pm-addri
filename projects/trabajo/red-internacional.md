@@ -139,3 +139,7 @@ Mustafa (DAHLEH Realty) viene a Alicante del 30 nov al 4 dic, 3 personas (= viaj
 - Cambio de plan: alquilan coche (sin recogida en el aeropuerto). Lun 30: Nature Views 13:00 → Aura ~15:30 → sede de Benejúzar ~18:00 (firma del acuerdo; pendiente confirmar que se firmó y quién firmó por MPC).
 - Tras la visita: **ven mucho potencial en Aura**. Mar 1 dic: Pórtico Plaza II.
 - Material: Investor Packs (EN) v4 de Aura y Pórtico II (ver inversores-packs.md).
+
+
+## 7 dic 2026
+- Mustafa (DAHLEH) agradece la visita y prepara un plan de cooperación; respuesta redactada en el chat. Comité: rotular la oficina de NV con Aura Murcia y Pórtico II para las agencias internacionales que la visitan.
