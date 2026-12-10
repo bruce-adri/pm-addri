@@ -2,7 +2,7 @@
 area: trabajo
 status: 🟢 activo
 priority: crítica
-updated: 2026-11-01
+updated: 2026-12-10
 ---
 
 # Aura Condomina — Fase 1 (250 viv., Nueva Condomina, Murcia)
@@ -11,6 +11,7 @@ updated: 2026-11-01
 - Asistentes: Manuel, Ollana, María José, Edu, Antonio Luis. Decisión: **antes de bajar precios**, mailing de campaña a los leads actuales con descuentos de hasta 15.000 € + Plan 20K.
 - Opciones para estudiar (9 dic, `Bruce/01 Dirección/2026-12-09 Aura Murcia — Opciones de precio bloque 1 (v1).pdf`; generador en `bruce/knowledge/mpc-group/reports-comerciales/2026-12-09-aura-precios-opciones/`): acuerdo del 3 dic −438.000 €, A (solo 2D grande −8.000 €) −104.000 €, B (fija por tipología) −203.000 €.
 - Mailing (9 dic): «Este año, pide tu casa a los Reyes», hasta 15.000 € sin detalle por vivienda, Aura Murcia, hasta el 10/01/2027, se suma al Plan 20K, con el tour virtual del 2D. Diseño v2 para Jonathan en `Bruce/07 Marketing/`.
+- Email a Manuel con las tres opciones (10 dic): redactado en el chat, falta la recomendación y el objetivo de Adrián, los destinatarios y enviarlo.
 - Pendiente: pasarlo a Jonathan (10 ene en domingo, landing mientras no cargue auramurcia.es, logo oficial, excluir a quien tiene reserva o contrato); Manuel decide si el descuento se suma a una bajada posterior o la sustituye, y qué opción de precio se aplica.
 
 ## Revisión de precios del bloque 1 (25 nov 2026)
