@@ -156,3 +156,6 @@ Descartadas por no estar activas en el sector ahora mismo o no ser Murcia: Mirya
 - Charo (RR. HH.) propuso una oferta de asesor/a que cierra ventas (1 año de exp., inglés imprescindible, 20 h). A Adrián no le encaja para el stand.
 - Respuesta redactada con 2 opciones: **A** asesor/a (2 años de exp., inglés valorable, disponibilidad en fin de semana) y **B** informador/a comercial de stand (capta contactos y concierta visitas; jue-sáb, tardes y sábado completo, 20 h). Sin variable en ninguna. Preferida: la B.
 - Pendiente: confirmar el horario real del stand para fijar los turnos; respuesta de Charo.
+
+## 11 dic 2026
+- Decidido: Esther entra en enero como comercial de Aura (entrevista con Adrián el 9 dic: mucha experiencia, 12 años como responsable de punto de venta en Taray, inmobiliaria propia Infokasa desde 2020). Pendiente: fecha exacta y si mantiene Infokasa (resolver en contrato).

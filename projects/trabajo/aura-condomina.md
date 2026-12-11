@@ -397,3 +397,6 @@ Propuesta para Manuel: 75 % de la comisión (1,5 % nacional / 3 % internacional)
 
 ## 7 dic 2026
 - Comité: Abanca se retira de la financiación de Aura; seguimos con CaixaBank, Bankinter e Ibercaja. Caseta (chimenea) y oficina (suelo nuevo, vinilo hasta el suelo) → Jonathan. Tour virtual del 2D incluido en la maqueta virtual. C.C. Nueva Condomina: ver con Roberto ubicación y coste. Precios del bloque 1: reunión a las 16:30, resultado pendiente.
+
+## 11 dic 2026
+- Primera venta de Aura con agencia: Inmo Home Spain (la de la feria Reside Murcia), 3D, 350.900 € + IVA, Francisco Hernández; operación de Oskar y María. Mailing de Reyes enviado el 10 dic. Precios del bloque 1: en espera y estudio.

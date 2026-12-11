@@ -76,3 +76,6 @@ Entregables para Manuel: "La IA como jefe de gabinete del CEO" + anexo práctico
 - Informe anual "Acciones y gestiones 2026: Comercial y Marketing", borrador v2 (5 págs., `~/Desktop/Bruce/00 En curso/`). Manuel le dijo a Adrián que dirige los dos departamentos "de forma estratégica y no impulsiva" → apartado 1 con 6 principios y pruebas. Representación de MPC: 15 actos, 9 días fuera. Pendiente: respuestas de Adrián (Alfonso X, New Orleans, Utrecht, Pórtico II mayo/junio, Manu), portada de 1 página → auditor → 01 Dirección.
 
 - **23 nov 2026:** comité celebrado. Notas manuscritas transcritas en `knowledge/mpc-group/reports-comerciales/2026-11-23-comite/notas-comite-23nov.md`. Faltan por aclarar el Plan 20K, las disponibilidades y la personalización de Pórtico II.
+
+## 11 dic 2026
+- Comité del 14 dic en la carpeta del Comité (1 pág.): Power BI 29/11-05/12, 194 CP, 4 visitas, 2 oportunidades, 1 venta, inversión en medios 3.500 €. Sin niveles de leads (decisión de Adrián). La Moleta 12: informe de compra del suelo 🟢 en Bruce/01 Dirección, no va al comité.
