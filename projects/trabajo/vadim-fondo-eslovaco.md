@@ -127,3 +127,7 @@ Piloto 6 meses sin SL; gastos al 50 % (MPC ≤1.500 €/mes; 4.500 € a 3 meses
 
 ## 7 dic 2026
 - Comité: Manuel, nada de crear sociedad con Arbitas por ahora; empezar colaborando. Encaja con el piloto sin SL de Adrián.
+
+
+## 14 dic 2026
+- Borrador de email a Peter (Arbitas), Vadim en CC: piloto de 6 meses sin sociedad (quizá en el futuro), costes al 50 % desde el primer día, exclusiva SK/CZ, DAHLEH en su red con pago directo de MPC, comisión del canal con la diferencia al 50 %, reembolso del viaje, revisión a 3 meses (≥3 reservas). Se les pide estimación de agencias colaboradoras y previsión mensual de visitas y reservas. Lo envía Adrián.
