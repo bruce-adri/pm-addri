@@ -159,3 +159,7 @@ Descartadas por no estar activas en el sector ahora mismo o no ser Murcia: Mirya
 
 ## 11 dic 2026
 - Decidido: Esther entra en enero como comercial de Aura (entrevista con Adrián el 9 dic: mucha experiencia, 12 años como responsable de punto de venta en Taray, inmobiliaria propia Infokasa desde 2020). Pendiente: fecha exacta y si mantiene Infokasa (resolver en contrato).
+
+
+## 14 dic 2026
+- Esther se incorpora el **viernes 15 de enero de 2027** al departamento comercial. Alta, contrato y bienvenida los lleva RRHH. Evento en el Calendario «Trabajo» (9:00) con avisos el 8 ene y 30 min antes.

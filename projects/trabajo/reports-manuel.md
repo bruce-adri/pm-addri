@@ -79,3 +79,7 @@ Entregables para Manuel: "La IA como jefe de gabinete del CEO" + anexo práctico
 
 ## 11 dic 2026
 - Comité del 14 dic en la carpeta del Comité (1 pág.): Power BI 29/11-05/12, 194 CP, 4 visitas, 2 oportunidades, 1 venta, inversión en medios 3.500 €. Sin niveles de leads (decisión de Adrián). La Moleta 12: informe de compra del suelo 🟢 en Bruce/01 Dirección, no va al comité.
+
+
+## 14 dic 2026
+- La Moleta 12: Eduardo envía su estudio (15,5 % con su tarifa, 14,1 % a la mediana por m² útil). Nuestra v1 del 11 dic tenía dos errores (descontaba un IVA que Idealista no incluye y comparaba m² construidos con zonas comunes): pasa a 99 Archivo. v2 (2 págs., auditada 🟢) en 01 Dirección: viable si el 3D se vende a una media ≥351.000 € + IVA. Pendiente: enviarla a Manuel.

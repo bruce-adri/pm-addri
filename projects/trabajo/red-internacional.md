@@ -143,3 +143,7 @@ Mustafa (DAHLEH Realty) viene a Alicante del 30 nov al 4 dic, 3 personas (= viaj
 
 ## 7 dic 2026
 - Mustafa (DAHLEH) agradece la visita y prepara un plan de cooperación; respuesta redactada en el chat. Comité: rotular la oficina de NV con Aura Murcia y Pórtico II para las agencias internacionales que la visitan.
+
+
+## 14 dic 2026
+- DAHLEH (Mustafa): email en inglés con los contratos de colaboración adjuntos; firma directa o por DocuSign, a su elección. Lo envía Adrián desde el correo de MPC.
