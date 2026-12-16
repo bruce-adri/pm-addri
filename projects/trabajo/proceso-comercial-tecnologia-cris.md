@@ -2,7 +2,7 @@
 area: trabajo
 status: 🟡 en marcha
 priority: alta
-updated: 2026-07-29
+updated: 2026-12-16
 ---
 
 # Proceso Comercial y Tecnología — con Cris
@@ -135,3 +135,9 @@ Pendiente sin resolver de sesiones anteriores: mover el PDF del informe desde `~
 - Pendiente de Eduardo: Despedida calculada desde la vuelta a S1; aviso diario solo para respuestas «con interés»; crear la tarea «Recontacto».
 
 - **23 nov 2026:** protocolo del Departamento Comercial enviado por email al equipo (María, Oskar, Isabel), con 6 puntos clave y la petición de revisar esta semana la Fase asignada por el CRM.
+
+
+## Protocolo de documentación y scoring (16 dic 2026)
+- v1 en `~/Desktop/Bruce/05 Equipo/2026-12-16 Equipo — Protocolo de documentación y scoring (v1).pdf`; fuente en el repo bruce (`knowledge/mpc-group/reports-comerciales/2026-12-16-protocolo-scoring/`).
+- Formas de pago: habitual 20 % + 80 % hipoteca; segunda residencia 15+15 % + 70 %; inversión 20+20 % + 60 %; campañas aparte. Criterio: endeudamiento máx. 35-40 % (Oihana, como los bancos).
+- Pendiente: validación de Oihana (documentación, protección de datos, plazo de 48 h) y envío al equipo.
