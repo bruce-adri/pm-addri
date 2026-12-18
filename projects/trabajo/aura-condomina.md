@@ -400,3 +400,7 @@ Propuesta para Manuel: 75 % de la comisión (1,5 % nacional / 3 % internacional)
 
 ## 11 dic 2026
 - Primera venta de Aura con agencia: Inmo Home Spain (la de la feria Reside Murcia), 3D, 350.900 € + IVA, Francisco Hernández; operación de Oskar y María. Mailing de Reyes enviado el 10 dic. Precios del bloque 1: en espera y estudio.
+
+## 18 dic 2026
+- Reyes por debajo de lo esperado; cuesta que el lead visite. Ratio: 10 visitas por venta (Pórtico II: 4). 3 visitas la semana del 21.
+- Persuadis: 9 leads en diciembre (447 clics, 2,0 %); email a Juanba y Miguel Ángel sin respuesta.

@@ -83,3 +83,6 @@ Entregables para Manuel: "La IA como jefe de gabinete del CEO" + anexo práctico
 
 ## 14 dic 2026
 - La Moleta 12: Eduardo envía su estudio (15,5 % con su tarifa, 14,1 % a la mediana por m² útil). Nuestra v1 del 11 dic tenía dos errores (descontaba un IVA que Idealista no incluye y comparaba m² construidos con zonas comunes): pasa a 99 Archivo. v2 (2 págs., auditada 🟢) en 01 Dirección: viable si el 3D se vende a una media ≥351.000 € + IVA. Pendiente: enviarla a Manuel.
+
+## 18 dic 2026
+- Report del comité del 21 dic en la carpeta del Comité (🟡 corregido). Adrián de vacaciones del 21/12 al 3/01; el comité se celebra sin él. 29 ventas en 2026, a falta de la de Pilar Segura.

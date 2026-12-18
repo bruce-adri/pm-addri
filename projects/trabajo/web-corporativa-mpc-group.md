@@ -34,3 +34,6 @@ Que mpc-group.es deje de parecer una agencia y se lea como un **promotor con 34 
 - **10 nov 2026 (tarde):** vídeo "Un día mediterráneo" v3 con metraje real (vídeo corporativo de MPC + Pexels, con el castillo de Santa Bárbara). `~/Desktop/Bruce/00 En curso/… (v3 castillo).mp4`. Pendiente: OK de Adrián, auditoría, WebM; originales de ISN Virtual.
 
 - **23 nov 2026 (comité):** mockup definitivo el **10 o el 12 de diciembre**; la web, funcionando en **Año Nuevo**.
+
+## 15-18 dic 2026
+- Web aprobada por Manuel y María Jesús en la reunión del 15 dic; muy buen ritmo.
